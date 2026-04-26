@@ -1,0 +1,16 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Détail du livre{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+    <h1>Détail du livre : {{ livre.titre }}</h1>
+
+    <img src="{{ livre.image }}" width="150" />
+
+    <p><strong>Prix:</strong> {{ livre.prix }} DT</p>
+    <p><strong>Résumé:</strong> {{ livre.resume }}</p>
+    <p><strong>Éditeur:</strong> {{ livre.editeur }}</p>
+    <p><strong>Date:</strong> {{ livre.dateEdition|date('d/m/Y') }}</p>
+</div>
+{% endblock %}
